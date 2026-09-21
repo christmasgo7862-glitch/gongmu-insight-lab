@@ -721,11 +721,134 @@ a{color:var(--teal)}
   .visualExportWrap{max-width:none;padding:0}
 }
 
+
+/* V27 · 31개 유형 전체보기 */
+.typeGuide{
+  margin-top:16px;
+  border:1px solid #d7e4df;
+  border-radius:22px;
+  overflow:hidden;
+  background:#fff;
+  box-shadow:0 10px 24px rgba(20,70,63,.05)
+}
+.typeGuide summary{
+  list-style:none;
+  cursor:pointer;
+  min-height:78px;
+  padding:18px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  font-weight:950;
+  font-size:18px;
+  color:#153f3b;
+  background:linear-gradient(135deg,#f2faf7 0%,#ffffff 62%,#fbf6ec 100%);
+}
+.typeGuide summary::-webkit-details-marker{display:none}
+.typeGuide summary:after{
+  content:"＋";
+  width:34px;height:34px;flex:0 0 34px;
+  border-radius:50%;
+  display:grid;place-items:center;
+  background:#0c776e;color:#fff;
+  font-size:20px;font-weight:900;
+  box-shadow:0 7px 16px rgba(12,119,110,.16)
+}
+.typeGuide[open] summary:after{content:"−"}
+.typeGuideSummary{
+  display:flex;align-items:center;gap:12px;min-width:0
+}
+.typeGuideIcon{
+  width:46px;height:46px;flex:0 0 46px;border-radius:50%;
+  display:grid;place-items:center;
+  background:linear-gradient(135deg,#17897d,#0b625f);
+  color:#fff;font-size:20px;font-weight:950
+}
+.typeGuideText b{display:block;font-size:18px;color:#153f3b}
+.typeGuideText span{display:block;margin-top:3px;font-size:11px;color:#6d7a77;font-weight:800}
+.typeGuideInside{
+  padding:18px;
+  border-top:1px solid #e2ebe8;
+  background:#fbfdfc
+}
+.typeGuideIntro{
+  margin:0 0 14px;
+  padding:11px 13px;
+  border-radius:14px;
+  background:#eef7f4;
+  color:#506560;
+  font-size:12px;
+  line-height:1.6;
+  border:1px solid #d7e7e2
+}
+.typeGroup{margin-top:14px}
+.typeGroup:first-of-type{margin-top:0}
+.typeGroupTitle{
+  display:flex;align-items:center;gap:8px;
+  font-size:13px;font-weight:950;color:#174a45;
+  margin:0 0 8px
+}
+.typeGroupCode{
+  width:26px;height:26px;border-radius:50%;
+  display:grid;place-items:center;
+  background:#0d766e;color:#fff;font-size:10px;font-weight:950
+}
+.typeGrid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:9px
+}
+.typeItem{
+  border:1px solid #dfe8e5;
+  border-radius:14px;
+  padding:11px 12px;
+  background:#fff;
+  min-width:0
+}
+.typeItem strong{
+  display:flex;align-items:center;gap:7px;
+  font-size:13px;color:#183e3b
+}
+.typeItem em{
+  font-style:normal;
+  font-size:9px;
+  font-weight:950;
+  color:#0f786f;
+  background:#e6f5f0;
+  padding:3px 6px;
+  border-radius:999px;
+  white-space:nowrap
+}
+.typeItem p{
+  margin:5px 0 0;
+  font-size:11px;
+  line-height:1.5;
+  color:#66736f
+}
+.typeBalanced{
+  margin-top:14px;
+  border:1px solid #d7c8a8;
+  background:linear-gradient(135deg,#fffaf0,#fff);
+  border-radius:16px;
+  padding:13px
+}
+.typeBalanced strong{font-size:14px;color:#725222}
+.typeBalanced p{margin:5px 0 0;font-size:11px;line-height:1.55;color:#716754}
+
+@media(max-width:760px){
+  .typeGuide summary{padding:15px 16px;min-height:70px}
+  .typeGuideText b{font-size:16px}
+  .typeGuideText span{font-size:10px}
+  .typeGrid{grid-template-columns:1fr}
+  .typeGuideInside{padding:14px}
+}
+
 </style>
 </head>
 <body>
 <div class="app">
-  <div class="topbar"><div class="brand">퍼스널 공직생활 프로파일 <span style="font-size:11px;color:#7a8784;font-weight:800">V26</span><small>Public Service Workstyle & Stress Profile</small></div><span class="version">DUAL V26 · VISUAL RESULT LINK EMAIL</span></div>
+  <div class="topbar"><div class="brand">퍼스널 공직생활 프로파일 <span style="font-size:11px;color:#7a8784;font-weight:800">V27</span><small>Public Service Workstyle & Stress Profile</small></div><span class="version">DUAL V27 · 31 TYPE GUIDE</span></div>
 
   <section id="intro">
     <div class="hero">
@@ -766,6 +889,95 @@ a{color:var(--teal)}
       <p class="fine"><b>휴대폰 사용 안내:</b> 다운로드한 index.html을 파일 앱에서 직접 열지 말고, GitHub Pages처럼 배포된 웹주소에서 실행하세요. 일부 휴대폰 파일 뷰어는 JavaScript 버튼 동작을 제한합니다.</p>
       <p class="fine"><b>개인정보 설계:</b> 이름 입력은 선택이며, 검사 응답과 결과는 브라우저 안에서만 계산됩니다. 앱 자체 서버로 응답을 전송하거나 저장하지 않습니다.</p>
 
+      <details class="typeGuide">
+        <summary>
+          <span class="typeGuideSummary">
+            <span class="typeGuideIcon">31</span>
+            <span class="typeGuideText">
+              <b>31가지 업무유형 전체 보기</b>
+              <span>6개 업무성향 축의 상위 2개 조합 30유형 + 균형 통합형</span>
+            </span>
+          </span>
+        </summary>
+        <div class="typeGuideInside">
+          <p class="typeGuideIntro">
+            같은 두 축이라도 <b>어느 축이 먼저 나타나는지</b>에 따라 유형이 달라집니다.
+            예: <b>정밀 실행형(P→D)</b>과 <b>실행 검증형(D→P)</b>은 서로 다른 유형입니다.
+          </p>
+
+          <div class="typeGroup">
+            <div class="typeGroupTitle"><span class="typeGroupCode">P</span> 기준·정확성 중심</div>
+            <div class="typeGrid">
+              <div class="typeItem"><strong>정밀 실행형 <em>P→D</em></strong><p>정확성을 확보한 뒤 실행 속도를 높이는 안정적 실무가</p></div>
+              <div class="typeItem"><strong>신뢰 조율형 <em>P→R</em></strong><p>근거를 바탕으로 사람을 설득하고 관계를 안정시키는 조율가</p></div>
+              <div class="typeItem"><strong>원칙 설계형 <em>P→B</em></strong><p>기준과 책임범위를 분명히 해 업무의 흔들림을 줄이는 설계가</p></div>
+              <div class="typeItem"><strong>개선 검증형 <em>P→F</em></strong><p>새로운 방법을 받아들이되 근거와 위험을 꼼꼼히 검증하는 개선가</p></div>
+              <div class="typeItem"><strong>근거 보고형 <em>P→C</em></strong><p>사실과 근거를 구조화해 설명 가능한 업무를 만드는 보고가</p></div>
+            </div>
+          </div>
+
+          <div class="typeGroup">
+            <div class="typeGroupTitle"><span class="typeGroupCode">D</span> 실행·추진 중심</div>
+            <div class="typeGrid">
+              <div class="typeItem"><strong>실행 검증형 <em>D→P</em></strong><p>먼저 움직이되 핵심 오류를 놓치지 않도록 빠르게 검증하는 실행가</p></div>
+              <div class="typeItem"><strong>협업 추진형 <em>D→R</em></strong><p>사람을 모으고 분위기를 살리며 일을 앞으로 끌고 가는 추진가</p></div>
+              <div class="typeItem"><strong>전략 실행형 <em>D→B</em></strong><p>우선순위를 분명히 정하고 핵심 업무에 자원을 집중하는 실행가</p></div>
+              <div class="typeItem"><strong>기민 개척형 <em>D→F</em></strong><p>변화에 빠르게 반응하고 새로운 길을 먼저 열어보는 개척가</p></div>
+              <div class="typeItem"><strong>성과 공유형 <em>D→C</em></strong><p>진행과 결과를 보이게 만들며 조직의 속도를 높이는 실행가</p></div>
+            </div>
+          </div>
+
+          <div class="typeGroup">
+            <div class="typeGroupTitle"><span class="typeGroupCode">R</span> 관계·조율 중심</div>
+            <div class="typeGrid">
+              <div class="typeItem"><strong>공감 검토형 <em>R→P</em></strong><p>상대의 입장을 살피면서도 기준과 사실을 놓치지 않는 협업가</p></div>
+              <div class="typeItem"><strong>조율 추진형 <em>R→D</em></strong><p>충분히 소통한 뒤 합의를 실행으로 연결하는 조율가</p></div>
+              <div class="typeItem"><strong>배려 경계형 <em>R→B</em></strong><p>관계를 지키면서도 무리한 부탁에는 부드럽게 선을 긋는 실무가</p></div>
+              <div class="typeItem"><strong>유연 조율형 <em>R→F</em></strong><p>사람과 상황에 맞춰 표현과 방식을 바꾸는 적응형 조율가</p></div>
+              <div class="typeItem"><strong>협업 연결형 <em>R→C</em></strong><p>사람과 정보를 연결해 팀의 공백을 줄이는 관계 중심 연결가</p></div>
+            </div>
+          </div>
+
+          <div class="typeGroup">
+            <div class="typeGroupTitle"><span class="typeGroupCode">B</span> 경계·우선순위 중심</div>
+            <div class="typeGrid">
+              <div class="typeItem"><strong>기준 수호형 <em>B→P</em></strong><p>책임범위와 근거를 함께 지켜 위험을 줄이는 단단한 실무가</p></div>
+              <div class="typeItem"><strong>우선순위 추진형 <em>B→D</em></strong><p>해야 할 일과 하지 않을 일을 나누고 핵심을 끝내는 실무가</p></div>
+              <div class="typeItem"><strong>단단한 조율형 <em>B→R</em></strong><p>경계를 분명히 하면서도 관계가 깨지지 않게 설명하는 조율가</p></div>
+              <div class="typeItem"><strong>선택 조정형 <em>B→F</em></strong><p>과부하를 막기 위해 범위를 줄이고 상황에 맞게 재배치하는 실무가</p></div>
+              <div class="typeItem"><strong>책임 소통형 <em>B→C</em></strong><p>담당과 범위를 명확히 공유해 업무 떠넘김과 누락을 줄이는 실무가</p></div>
+            </div>
+          </div>
+
+          <div class="typeGroup">
+            <div class="typeGroupTitle"><span class="typeGroupCode">F</span> 변화·유연 중심</div>
+            <div class="typeGrid">
+              <div class="typeItem"><strong>유연 검증형 <em>F→P</em></strong><p>새로운 상황에 적응하면서도 핵심 기준을 다시 점검하는 실무가</p></div>
+              <div class="typeItem"><strong>변화 추진형 <em>F→D</em></strong><p>변화의 신호를 빠르게 읽고 즉시 실행으로 옮기는 실무가</p></div>
+              <div class="typeItem"><strong>상황 중재형 <em>F→R</em></strong><p>맥락과 감정을 읽으며 갈등 상황의 대안을 찾는 중재가</p></div>
+              <div class="typeItem"><strong>적응 관리형 <em>F→B</em></strong><p>상황 변화에 대응하면서도 에너지와 업무범위를 관리하는 실무가</p></div>
+              <div class="typeItem"><strong>변화 연결형 <em>F→C</em></strong><p>바뀐 상황을 빠르게 정리해 필요한 사람에게 연결하는 실무가</p></div>
+            </div>
+          </div>
+
+          <div class="typeGroup">
+            <div class="typeGroupTitle"><span class="typeGroupCode">C</span> 보고·공유 중심</div>
+            <div class="typeGrid">
+              <div class="typeItem"><strong>보고 설계형 <em>C→P</em></strong><p>정보를 근거 중심으로 정리해 명확한 판단을 돕는 보고가</p></div>
+              <div class="typeItem"><strong>진행 연결형 <em>C→D</em></strong><p>짧은 공유와 보고로 사람들의 다음 행동을 빠르게 만드는 연결가</p></div>
+              <div class="typeItem"><strong>소통 조율형 <em>C→R</em></strong><p>상대가 이해할 수 있는 방식으로 설명하며 합의를 만드는 소통가</p></div>
+              <div class="typeItem"><strong>책임 명료형 <em>C→B</em></strong><p>담당·기한·범위를 투명하게 공유해 협업의 혼선을 줄이는 실무가</p></div>
+              <div class="typeItem"><strong>정보 적응형 <em>C→F</em></strong><p>변화를 빠르게 포착하고 정보를 재정리해 대응을 돕는 연결가</p></div>
+            </div>
+          </div>
+
+          <div class="typeBalanced">
+            <strong>31. 균형 통합형 · BAL</strong>
+            <p>특정 방식에 치우치기보다 여러 기준을 두루 보며 상황에 맞게 조합하는 통합형 실무가</p>
+          </div>
+        </div>
+      </details>
+
       <details class="evidence">
         <summary>설계 근거 · 출처 · 검증 한계 보기</summary>
         <div class="inside">
@@ -785,7 +997,7 @@ a{color:var(--teal)}
           <div class="ref"><b>Khalid &amp; Syed (2024)</b><br><span>341개 연구를 검토해 직원 정신건강과 웰빙의 선행요인과 결과를 개인·조직·거시 수준에서 통합적으로 살폈습니다. 본 앱은 스트레스를 개인 특성만으로 설명하지 않는 원칙을 따릅니다.</span><br><a href="https://doi.org/10.1016/j.hrmr.2023.100998" target="_blank" rel="noopener">DOI</a></div>
           <div class="ref"><b>AERA · APA · NCME Testing Standards</b><br><span>현행 권위 기준은 2014판이며, 2024년부터 공동위원회가 차기 개정 작업을 진행하고 있습니다. 본 앱은 타당도·신뢰도·공정성·해석 한계 공개 원칙을 따르되, 자체 규준이 완성되기 전에는 표준화 검사라고 주장하지 않습니다.</span><br><a href="https://www.aera.net/Newsroom/Members-of-the-Joint-Committee-for-the-Revision-of-the-Standards-for-Educational-and-Psychological-Testing-Named" target="_blank" rel="noopener">2024 개정위원회 안내</a></div>
           <h3>전문 서비스 수준으로 가기 위한 검증 로드맵</h3>
-          <p>현재 V26은 <b>근거참조형 파일럿 버전</b>입니다. 31유형은 외부 표준검사의 유형을 가져온 것이 아니라 이 앱의 6개 업무축 조합으로 만든 자체 분류체계입니다. 따라서 현재 단계에서 표준화된 성격검사 또는 전문가 검증 완료 검사라고 표현해서는 안 됩니다. 전문가용 표준화 수준으로 가려면 실제 공무원 표본을 통한 문항분석, 내적일관성(omega 등), 재검사 신뢰도, 요인구조, 준거타당도, 집단 간 공정성, 규준·백분위 구축이 필요합니다.</p>
+          <p>현재 V27은 <b>근거참조형 파일럿 버전</b>입니다. 31유형은 외부 표준검사의 유형을 가져온 것이 아니라 이 앱의 6개 업무축 조합으로 만든 자체 분류체계입니다. 따라서 현재 단계에서 표준화된 성격검사 또는 전문가 검증 완료 검사라고 표현해서는 안 됩니다. 전문가용 표준화 수준으로 가려면 실제 공무원 표본을 통한 문항분석, 내적일관성(omega 등), 재검사 신뢰도, 요인구조, 준거타당도, 집단 간 공정성, 규준·백분위 구축이 필요합니다.</p>
         </div>
       </details>
     </div>

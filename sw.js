@@ -1,4 +1,4 @@
-const PPL_DOWNLOAD_CACHE='ppl-download-v26';
+const PPL_DOWNLOAD_CACHE='ppl-download-v27';
 
 self.addEventListener('install',event=>{
   self.skipWaiting();
